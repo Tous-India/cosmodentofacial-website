@@ -1,0 +1,17 @@
+import Layout from "@/components/layout/Layout";
+import Section2 from "@/components/sections/l1-course/Section2";
+import Section1 from "@/components/sections/l1-course/Section1";
+
+
+// import SectionHeader from "@/components/layout/SectionHeader";
+export default function l1Course() {
+  return (
+    <>
+      <Layout headerStyle={2} footerStyle={2} offcanvas_bg="vl-offcanvas-bg-2" offcanvas_menu="vl-offcanvas-menu-2" offcanvas_social="vl-offcanvas-social-2">
+        {/* <SectionHeader title="Terms And Conditions" current="Terms And Conditions" isGroup={false} linkGroup="" pageGroup="" /> */}
+        <Section2 />
+        <Section1 />
+      </Layout>
+    </>
+  );
+}

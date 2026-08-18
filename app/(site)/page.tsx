@@ -1,0 +1,27 @@
+import Layout from "@/components/layout/Layout";
+import Section1 from "@/components/sections/home-2/Section1";
+import Section2 from "@/components/sections/home-2/Section2";
+import Section3 from "@/components/sections/home-2/Section3";
+import Section4 from "@/components/sections/home-2/Section4";
+import Section5 from "@/components/sections/home-2/Section5";
+import SectionAld from "@/components/sections/home-2/SectionAld";
+import Section8 from "@/components/sections/home-2/Section8";
+import Section9 from "@/components/sections/home-2/Section9";
+import Section10 from "@/components/sections/home-2/Section10";
+export default function Home() {
+      return (
+        <>
+          <Layout headerStyle={2} footerStyle={2} offcanvas_bg="vl-offcanvas-bg-2" offcanvas_menu="vl-offcanvas-menu-2" offcanvas_social="vl-offcanvas-social-2">
+            <Section1 />
+            <Section2 />
+            <Section3 />
+            <Section4 />
+            <Section5 />
+            <SectionAld />
+            <Section8 />
+            <Section9 />
+            <Section10 />
+          </Layout>
+        </>
+      );
+}
